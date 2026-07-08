@@ -84,13 +84,24 @@
           </h3>
         </div>
 
-        <form id="contactForm">
+        <form
+          id="contactForm"
+          name="contacto"
+          method="POST"
+          data-netlify="true"
+          netlify-honeypot="bot-field"
+        >
+          <input type="hidden" name="form-name" value="contacto" />
+          <p style="display: none">
+            <label>No completar: <input name="bot-field" /></label>
+          </p>
           <div class="row align-items-stretch mb-5">
             <div class="col-md-6">
               <div class="form-group">
                 <input
                   class="form-control"
                   id="name"
+                  name="nombre"
                   type="text"
                   placeholder="Tu Nombre *"
                   required
@@ -99,6 +110,7 @@
               <div class="form-group">
                 <input
                   class="form-control"
+                  name="email"
                   id="email"
                   type="email"
                   placeholder="Tu Email *"
@@ -108,6 +120,7 @@
               <div class="form-group mb-md-0">
                 <input
                   class="form-control"
+                  name="telefono"
                   id="phone"
                   type="tel"
                   placeholder="Tu Teléfono *"
@@ -119,6 +132,7 @@
               <div class="form-group form-group-textarea mb-md-0">
                 <textarea
                   class="form-control"
+                  name="mensaje"
                   id="message"
                   placeholder="Tu Mensaje *"
                   required
