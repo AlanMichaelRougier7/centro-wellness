@@ -1,15 +1,5 @@
 @charset "UTF-8";
-/*!
-* Start Bootstrap - Agency v7.0.12 (https://startbootstrap.com/theme/agency)
-* Copyright 2013-2023 Start Bootstrap
-* Licensed under MIT (https://github.com/StartBootstrap/startbootstrap-agency/blob/master/LICENSE)
-*/
-/*!
- * Bootstrap  v5.2.3 (https://getbootstrap.com/)
- * Copyright 2011-2022 The Bootstrap Authors
- * Copyright 2011-2022 Twitter, Inc.
- * Licensed under MIT (https://github.com/twbs/bootstrap/blob/main/LICENSE)
- */
+
 :root {
   --bs-blue: #0d6efd;
   --bs-indigo: #6610f2;
@@ -11408,7 +11398,7 @@ p {
     transition: font-size 0.3s ease-in-out;
   }
   #mainNav .navbar-brand img {
-    height: 2rem;
+    height: 7rem;
     transition: height 0.3s ease-in-out;
   }
   #mainNav.navbar-shrink {
@@ -11945,10 +11935,7 @@ section#contact form#contactForm :-ms-input-placeholder {
     "Noto Color Emoji";
 }
 .navbar-brand img {
-  height: 100px !important;
   width: auto;
-  max-height: none !important;
-  margin-left: -50px;
 }
 .whatsapp-float {
   position: fixed;
@@ -11971,4 +11958,8 @@ section#contact form#contactForm :-ms-input-placeholder {
 .whatsapp-float:hover {
   transform: scale(1.1);
   color: #fff;
+}
+#intro p.large {
+  font-size: 2rem;
+  line-height: 1.6;
 }
